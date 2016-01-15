@@ -13,3 +13,15 @@ http://datamaps.github.io/
 http://maptimeboston.github.io/d3-maptime/#/
 
 http://bost.ocks.org/mike/path/
+
+http://www.d3noob.org/2014/01/tree-diagrams-in-d3js_11.html
+
+http://www.robschmuecker.com/d3-js-drag-and-drop-zoomable-tree/
+
+http://socialcompare.com/en/comparison/javascript-graphs-and-charts-libraries
+
+http://bost.ocks.org/mike/
+
+http://stackoverflow.com/questions/16701338/d3-js-combo-chart-line-and-scatter
+http://stackoverflow.com/questions/10086167/d3-how-to-deal-with-json-data-structures
+http://bost.ocks.org/mike/nest/
