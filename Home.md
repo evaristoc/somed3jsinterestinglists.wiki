@@ -3,8 +3,12 @@ Welcome to the somed3jsinterestinglists wiki!
 http://d3js.org/
 
 https://uwdata.github.io/d3-tutorials/
+https://github.com/uwdata
 
 https://square.github.io/intro-to-d3/
+https://github.com/square
+
+https://www.dashingd3js.com/
 
 http://biovisualize.github.io/d3visualization/
 
